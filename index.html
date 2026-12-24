@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e6e7e8">
+  <meta name="description" content="Robostudio builds production web applications, agentic workflows, and custom interfaces.">
+  <title>Robostudio — AI Systems & Web Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Robostudio home"><span class="brand-mark">ROBOSTUDIO</span><span class="brand-descriptor">AI SYSTEMS <i>&</i><br>WEB ENGINEERING</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#capabilities">Capabilities</a><a href="#architecture">Architecture</a><a href="#contact">Contact</a></nav>
+    <span class="availability"><b></b> AVAILABLE FOR SELECT BUILDS</span>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" id="hero-media">
+        <canvas id="fallback-canvas" aria-hidden="true"></canvas>
+        <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.svg" aria-label="Close-up of a precision robot with a breathing LED ring">
+          <source src="assets/hero-robot-loop.mp4" type="video/mp4">
+        </video>
+        <div class="media-scrim"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-tick"></span> SYS // 09 <span class="eyebrow-rule"></span> INDEPENDENT ENGINEERING STUDIO</p>
+        <h1 id="hero-title">WE SHIP WEB<br>SYSTEMS THAT<br><em>THINK.</em></h1>
+        <p class="hero-copy">Custom React applications, reliable tool-using AI, and the design systems that bring them into one production-ready product.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#contact">Start a scoped build <span>↗</span></a><a class="text-link" href="#work">Inspect recent ships <span>↓</span></a></div>
+      </div>
+      <div class="hero-spec mono"><span>FIELD NOTE / 026</span><span>INTERFACE × INTELLIGENCE</span><span>01 — 04</span></div>
+      <aside class="reel-card" aria-label="Hero media controls and project telemetry">
+        <div class="reel-top"><span class="mono">LIVE STUDY / 01</span><button id="video-toggle" type="button" aria-pressed="false">PAUSE LOOP <span aria-hidden="true">Ⅱ</span></button></div>
+        <div class="telemetry"><div><span class="mono">P95 RESPONSE</span><strong>184<span>ms</span></strong></div><div><span class="mono">RUNTIME</span><strong>EDGE<span> / EU</span></strong></div><div class="signal" aria-label="System signal active"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </aside>
+      <a class="scroll-mark mono" href="#work"><span>SCROLL TO INDEX</span><b>↓</b></a>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading"><p class="eyebrow mono">01 / SELECTED COMMISSIONS</p><p class="section-note">A few systems, in production.<br>Details open on selection.</p></div>
+      <div class="project-list">
+        <details class="project-row" open><summary><span class="project-no mono">01</span><span class="project-name">Northline<br><small>LOGISTICS / OPERATIONS</small></span><span class="project-problem">Dispatch teams were losing hours to fragmented shipment updates.</span><span class="project-build">Event-driven ops console<br><small>Next.js · tool-use agent · Postgres</small></span><span class="project-outcome mono">−42%<small>EXCEPTION TIME</small></span><span class="expand-icon">+</span></summary><div class="dossier"><span class="mono">DOSSIER / 01</span><p>Unified live tracking, carrier data, and human-approved agent actions in one auditable workspace.</p><span class="mono">STACK / NEXT.JS · TYPESCRIPT · POSTGRES · QUEUE WORKERS</span><span class="mono">EVAL / 600 ROUTING CASES · 98.7% CORRECT TOOL SELECTION</span></div></details>
+        <details class="project-row"><summary><span class="project-no mono">02</span><span class="project-name">Forma Health<br><small>HEALTH / INTAKE</small></span><span class="project-problem">Clinicians needed structured intake without adding admin load.</span><span class="project-build">Guided intake application<br><small>React · retrieval · review queue</small></span><span class="project-outcome mono">3.1×<small>FASTER REVIEW</small></span><span class="expand-icon">+</span></summary><div class="dossier"><span class="mono">DOSSIER / 02</span><p>Source-grounded intake summaries route uncertain fields to a clinician review queue with an explicit evidence trail.</p><span class="mono">STACK / REACT · PYTHON · VECTOR SEARCH · AUDIT LOG</span><span class="mono">EVAL / CITATION COVERAGE · ABSTENTION · FIELD ACCURACY</span></div></details>
+        <details class="project-row"><summary><span class="project-no mono">03</span><span class="project-name">Morrow Supply<br><small>COMMERCE / MATERIALS</small></span><span class="project-problem">A technical catalog made product comparison slow and opaque.</span><span class="project-build">Specification-led storefront<br><small>Next.js · edge cache · design system</small></span><span class="project-outcome mono">+18%<small>QUOTE STARTS</small></span><span class="expand-icon">+</span></summary><div class="dossier"><span class="mono">DOSSIER / 03</span><p>Dense product data became a fast, accessible catalog with comparison states and a shorter quote path.</p><span class="mono">STACK / NEXT.JS · CMS · EDGE CACHE · WCAG 2.2 AA</span><span class="mono">EVAL / CWV BUDGETS · KEYBOARD PATHS · FUNNEL EVENTS</span></div></details>
+        <details class="project-row"><summary><span class="project-no mono">04</span><span class="project-name">Atlas Desk<br><small>KNOWLEDGE / INTERNAL TOOLS</small></span><span class="project-problem">Staff answers were scattered across policy and support documents.</span><span class="project-build">Grounded knowledge workspace<br><small>RAG · eval harness · permissions</small></span><span class="project-outcome mono">−31%<small>HANDOFFS</small></span><span class="expand-icon">+</span></summary><div class="dossier"><span class="mono">DOSSIER / 04</span><p>Permission-aware retrieval returns cited answers, with low-confidence requests handed off to the right team.</p><span class="mono">STACK / TYPESCRIPT · RAG · OIDC · OBSERVABILITY</span><span class="mono">EVAL / RETRIEVAL RECALL · GROUNDEDNESS · ACCESS CONTROL</span></div></details>
+      </div>
+      <p class="fiction-note mono">COMMISSION DETAILS SHOWN AS REPRESENTATIVE ENGAGEMENTS.</p>
+    </section>
+
+    <section class="section capabilities" id="capabilities">
+      <div class="section-heading"><p class="eyebrow mono">02 / CAPABILITIES</p><p class="section-note">One accountable team, from<br>interface to inference.</p></div>
+      <div class="cap-grid">
+        <article class="cap-column"><div class="cap-index mono">A — WEB / INTERFACE</div><h2>Products people<br>can use at speed.</h2><p>Fast, considered interfaces built around the work people actually need to do.</p><ul><li>Design systems and component libraries</li><li>SSR, edge rendering, and React applications</li><li>Interactive product surfaces and data tools</li><li>Accessibility and Core Web Vitals budgets</li></ul><span class="cap-foot mono">REACT / NEXT.JS / TYPESCRIPT</span></article>
+        <article class="cap-column"><div class="cap-index mono">B — APPLIED AI / SYSTEMS</div><h2>Models with<br>clear boundaries.</h2><p>AI features grounded in your data, measurable against your cases, and safe to hand off.</p><ul><li>Deterministic tool calling and orchestration</li><li>Retrieval pipelines with source citations</li><li>Structured extraction and review queues</li><li>Evaluation, cost, and latency guardrails</li></ul><span class="cap-foot mono">RAG / EVALS / HUMAN REVIEW</span></article>
+      </div>
+    </section>
+
+    <section class="architecture" id="architecture"><div class="arch-intro"><p class="eyebrow mono">03 / DELIVERY MODEL</p><h2>Small slices.<br>Real conditions.</h2><p>We test the hard parts against real data and real users before scaling the build.</p></div><div class="process-list"><article><span class="process-no mono">01</span><div><h3>Audit & Spec</h3><p>System map, risk register, architecture and delivery plan.</p></div><span class="duration mono">1—2 WKS</span></article><article><span class="process-no mono">02</span><div><h3>Vertical Slice</h3><p>A working path through the interface, data, and model layer.</p></div><span class="duration mono">2—4 WKS</span></article><article><span class="process-no mono">03</span><div><h3>Hardening & Handoff</h3><p>Evaluation, observability, performance, and team enablement.</p></div><span class="duration mono">1—3 WKS</span></article></div></section>
+
+    <section class="section contact-section" id="contact"><div class="contact-intro"><p class="eyebrow mono">04 / DIRECT SCOPING</p><h2>Bring the<br>complicated bit.</h2><p>Tell us what is blocked, brittle, or ready for its next version. We’ll reply with a useful first step.</p><div class="email-line"><a href="mailto:engineering@robostudio.studio">engineering@robostudio.studio</a><button id="copy-email" type="button" aria-label="Copy engineering email">COPY ↗</button></div><span class="copy-status mono" aria-live="polite"></span></div>
+      <form id="contact-form"><label>WORK EMAIL<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label><div class="form-split"><label>PROJECT TYPE<select name="type" required><option value="" disabled selected>Select a type</option><option>Web App</option><option>AI + Web</option><option>AI Pipeline</option></select></label><label>TARGET TIMELINE<select name="timeline" required><option value="" disabled selected>Select a window</option><option>Under 1 month</option><option>1–3 months</option><option>3–6 months</option><option>Exploring</option></select></label></div><label>BRIEF<textarea name="brief" rows="4" placeholder="What needs to work better?" required></textarea></label><button class="button button-dark submit-button" type="submit">Send project brief <span>↗</span></button><p class="form-note mono">OPENS A PRE-FILLED EMAIL IN YOUR MAIL APP.</p></form>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#top">ROBOSTUDIO<span> / AI SYSTEMS & WEB ENGINEERING</span></a><span class="mono">INDEPENDENT STUDIO · EST. 2020</span><a class="mono" href="#top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
