@@ -1,7 +1,6 @@
 const video = document.querySelector('#hero-video');
 const canvas = document.querySelector('#fallback-canvas');
 const media = document.querySelector('#hero-media');
-const toggle = document.querySelector('#video-toggle');
 
 function drawFallback() {
   const rect = canvas.getBoundingClientRect();
@@ -32,11 +31,6 @@ video.addEventListener('error', showFallback);
 if (video.readyState >= 2) { video.classList.add('ready'); canvas.hidden = true; } else { drawFallback(); }
 window.addEventListener('resize', drawFallback, { passive: true });
 
-toggle.addEventListener('click', () => {
-  if (video.paused) { video.play().catch(showFallback); toggle.innerHTML = 'PAUSE LOOP <span aria-hidden="true">Ⅱ</span>'; toggle.setAttribute('aria-pressed', 'false'); }
-  else { video.pause(); toggle.innerHTML = 'PLAY LOOP <span aria-hidden="true">▶</span>'; toggle.setAttribute('aria-pressed', 'true'); }
-});
-
 document.querySelectorAll('.project-row').forEach((row) => {
   row.addEventListener('toggle', () => {
     if (row.open) document.querySelectorAll('.project-row').forEach((other) => { if (other !== row) other.open = false; });
@@ -56,89 +50,6 @@ document.querySelector('#contact-form').addEventListener('submit', (event) => {
   const subject = `Build enquiry — ${data.get('type')}`;
   const body = `Work email: ${data.get('email')}\nProject type: ${data.get('type')}\nTarget timeline: ${data.get('timeline')}\n\nBrief:\n${data.get('brief')}`;
   window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-});
-
-// Storage boundary for ratings. A remote adapter can replace these methods
-// with /api/ratings without changing the widget or its rendering logic.
-const ratingRepository = {
-  key: 'robostudio-ui-ratings-v1',
-  async all() {
-    try {
-      const saved = JSON.parse(window.localStorage.getItem(this.key) || '[]');
-      return Array.isArray(saved) ? saved.filter((entry) => entry && Number.isInteger(entry.score) && entry.score >= 1 && entry.score <= 5) : [];
-    } catch {
-      return [];
-    }
-  },
-  async add(rating) {
-    const entries = await this.all();
-    entries.push(rating);
-    window.localStorage.setItem(this.key, JSON.stringify(entries));
-    return entries;
-  },
-};
-
-const ratingForm = document.querySelector('#rating-form');
-const ratingSummary = document.querySelector('#rating-summary');
-const ratingFeedback = document.querySelector('#rating-feedback');
-const ratingComment = document.querySelector('#rating-comment');
-let selectedRating = 0;
-const selectedTags = new Set();
-
-function renderRatingSummary(entries) {
-  if (!entries.length) {
-    ratingSummary.textContent = 'No ratings yet';
-    return;
-  }
-  const average = entries.reduce((sum, entry) => sum + entry.score, 0) / entries.length;
-  ratingSummary.textContent = `${average.toFixed(1)} AVG  /  ${entries.length} ${entries.length === 1 ? 'RATING' : 'RATINGS'}`;
-}
-
-ratingRepository.all().then(renderRatingSummary);
-
-document.querySelectorAll('.rating-choice').forEach((button) => {
-  button.addEventListener('click', () => {
-    selectedRating = Number(button.dataset.rating);
-    document.querySelectorAll('.rating-choice').forEach((choice) => {
-      choice.setAttribute('aria-pressed', String(choice === button));
-    });
-    ratingFeedback.textContent = '';
-  });
-});
-
-document.querySelectorAll('[data-tag]').forEach((button) => {
-  button.addEventListener('click', () => {
-    const tag = button.dataset.tag;
-    if (selectedTags.has(tag)) selectedTags.delete(tag);
-    else selectedTags.add(tag);
-    button.setAttribute('aria-pressed', String(selectedTags.has(tag)));
-  });
-});
-
-ratingForm.addEventListener('submit', async (event) => {
-  event.preventDefault();
-  if (!selectedRating) {
-    ratingFeedback.textContent = 'Choose a score from 1 to 5 first.';
-    document.querySelector('.rating-choice').focus();
-    return;
-  }
-  const entry = {
-    score: selectedRating,
-    tags: [...selectedTags],
-    comment: ratingComment.value.trim(),
-    createdAt: new Date().toISOString(),
-  };
-  try {
-    const entries = await ratingRepository.add(entry);
-    renderRatingSummary(entries);
-    ratingFeedback.textContent = `Saved — thanks for the ${entry.score}/5 rating.`;
-    selectedRating = 0;
-    selectedTags.clear();
-    ratingComment.value = '';
-    document.querySelectorAll('.rating-choice, [data-tag]').forEach((button) => button.setAttribute('aria-pressed', 'false'));
-  } catch {
-    ratingFeedback.textContent = 'Could not save this rating in local storage.';
-  }
 });
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');

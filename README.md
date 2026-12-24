@@ -13,7 +13,3 @@ Replace `assets/hero-robot-loop.mp4` with a muted, landscape H.264 MP4 for the h
 ## Contact
 
 The scoping form validates the fields and opens a prefilled email to `engineering@robostudio.studio`. Replace this address with the agency's working inbox before launch.
-
-## UI ratings
-
-The “Rate this UI” widget stores scores, selected tags, and an optional note in browser `localStorage` under `robostudio-ui-ratings-v1`. Its small `ratingRepository` interface is async so a `/api/ratings` adapter can replace local storage without changing the widget.
