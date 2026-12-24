@@ -317,3 +317,12 @@ button, .button, .nav-link, .spec-label, .email-line button { font-variant-numer
 @media (prefers-reduced-motion: reduce) {
   .hero-actions .text-link { transition: none; }
 }
+
+@keyframes headline-reveal {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+.hero h1 { animation: headline-reveal 1.15s cubic-bezier(.22, .7, .18, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 { animation: none; clip-path: none; }
+}
