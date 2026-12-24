@@ -76,19 +76,19 @@ input::placeholder, textarea::placeholder { color: #3f454b; opacity: 1; }
 .rating-summary, .rating-scale legend, .rating-tags legend,
 .rating-comment, .rating-feedback { font-size: 12.5px; color: #3f454b; line-height: 1.45; }
 .project-name { font-size: 22px; }
-.project-problem { font-size: 15px; color: #3f454b; line-height: 1.5; }
-.project-build { font-size: 14px; line-height: 1.5; }
+.project-problem { font-size: 17px; color: #3f454b; line-height: 1.5; }
+.project-build { font-size: 15px; line-height: 1.5; }
 .project-outcome { font-size: 22px; }
 .project-outcome { color: var(--ink); }
 .dossier { margin: 0; padding: 19px 0 22px; display: grid; grid-template-columns: 5% 19% minmax(160px, 25%) minmax(180px, 1fr) 70px 28px; gap: 14px; border-left: 0; border-top: 1px solid var(--line); }
 .dossier > span:first-child { grid-column: 2; }
-.dossier p { grid-column: 3 / 5; max-width: none; font-size: 15px; line-height: 1.6; }
+.dossier p { grid-column: 3 / 5; max-width: none; font-size: 17px; line-height: 1.6; }
 .dossier > span:nth-of-type(2), .dossier > span:nth-of-type(3) { grid-column: 4 / 6; }
 .cap-column h2, .arch-intro h2, .contact-intro h2 { margin-bottom: 25px; }
-.cap-column > p { font-size: 16px; line-height: 1.6; color: #3f454b; }
+.cap-column > p { font-size: 17px; line-height: 1.6; color: #3f454b; }
 .cap-column li { font-size: 15px; line-height: 1.5; color: #2f3539; }
 .process-list h3 { font-size: 21px; }
-.process-list p { font-size: 15px; line-height: 1.55; color: #3f454b; }
+.process-list p { font-size: 16px; line-height: 1.55; color: #3f454b; }
 .architecture { padding-top: 74px; padding-bottom: 74px; }
 .contact-section { padding-top: 76px; padding-bottom: 82px; }
 .contact-intro h2 { margin-top: 26px; }
@@ -172,10 +172,10 @@ footer { min-height: 72px; }
   .project-no { font-size: 12.5px; }
   .project-name { font-size: 17px; }
   .project-name small, .project-build small { font-size: 12.5px; line-height: 1.35; }
-  .project-build { font-size: 13px; }
+  .project-build { font-size: 14px; }
   .dossier { grid-template-columns: 24px minmax(0, 1fr) minmax(0, 1fr) 14px; gap: 7px; padding: 15px 0; }
   .dossier > span:first-child { grid-column: 2 / 4; }
-  .dossier p { grid-column: 2 / 4; font-size: 14px; }
+  .dossier p { grid-column: 2 / 4; font-size: 16px; }
   .dossier > span:nth-of-type(2), .dossier > span:nth-of-type(3) { grid-column: 2 / 4; }
   .fiction-note { font-size: 12.5px; }
   .section-note { font-size: 14px; }
@@ -184,7 +184,7 @@ footer { min-height: 72px; }
   .rating-dock { padding: 36px 22px 32px; grid-template-columns: 1fr; gap: 22px; }
   .rating-form { grid-template-columns: 1fr; gap: 16px; }
   .rating-choice { min-height: 60px; }
-  .rating-choice span { font-size: 11px; }
+  .rating-choice span { font-size: 12.5px; }
   .rating-submit { min-height: 48px; }
   footer { padding: 18px 22px; }
 }
