@@ -298,3 +298,22 @@ button, .button, .nav-link, .spec-label, .email-line button { font-variant-numer
   .project-name { font-size: 17px; }
   .project-build { font-size: 13px; }
 }
+
+/* Clarify secondary actions and supporting copy while retaining the studio system. */
+.form-note { margin: 4px 0 10px; color: #3f454b; font: 14px/1.5 var(--font-sans); letter-spacing: 0; }
+.fiction-note { margin-top: 18px; color: #3f454b; font: 14px/1.5 var(--font-sans); letter-spacing: 0; }
+.capabilities .section-heading { display: grid; grid-template-columns: 1fr 1fr; column-gap: 0; }
+.capabilities .section-heading .section-note { grid-column: 2; padding-left: 8%; align-self: start; }
+.hero-actions .text-link { min-height: 50px; padding: 0 18px; border: 1px solid rgba(17,19,21,.38); display: inline-flex; align-items: center; gap: 8px; transition: border-color 160ms ease, background-color 160ms ease; }
+.hero-actions .text-link:hover, .hero-actions .text-link:focus-visible { border-color: #0ea5b7; background: rgba(244,245,245,.7); }
+.hero-actions .text-link span { padding-left: 0; }
+.loop-toggle { background: rgba(244,245,245,.72); border-color: rgba(17,19,21,.42); color: #111315; backdrop-filter: blur(6px); }
+.loop-toggle:hover { background: #f4f5f5; border-color: #0ea5b7; }
+@media (max-width: 560px) {
+  .capabilities .section-heading { grid-template-columns: minmax(0, 1fr); }
+  .capabilities .section-heading .section-note { grid-column: 1; padding-left: 0; }
+  .hero-actions .text-link { min-height: 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-actions .text-link { transition: none; }
+}
