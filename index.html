@@ -17,6 +17,7 @@
     <a class="brand" href="#top" aria-label="Robostudio home"><span class="brand-mark">ROBOSTUDIO</span><span class="brand-descriptor">AI SYSTEMS <i>&</i><br>WEB ENGINEERING</span></a>
     <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#capabilities">Capabilities</a><a href="#architecture">Architecture</a><a href="#contact">Contact</a></nav>
     <span class="availability"><b></b> AVAILABLE FOR SELECT BUILDS</span>
+    <a class="rating-trigger mono" href="#rate-ui"><span aria-hidden="true">✳</span> RATE UI</a>
   </header>
 
   <main id="top">
@@ -66,6 +67,22 @@
     <section class="section contact-section" id="contact"><div class="contact-intro"><p class="eyebrow mono">04 / DIRECT SCOPING</p><h2>Bring the<br>complicated bit.</h2><p>Tell us what is blocked, brittle, or ready for its next version. We’ll reply with a useful first step.</p><div class="email-line"><a href="mailto:engineering@robostudio.studio">engineering@robostudio.studio</a><button id="copy-email" type="button" aria-label="Copy engineering email">COPY ↗</button></div><span class="copy-status mono" aria-live="polite"></span></div>
       <form id="contact-form"><label>WORK EMAIL<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label><div class="form-split"><label>PROJECT TYPE<select name="type" required><option value="" disabled selected>Select a type</option><option>Web App</option><option>AI + Web</option><option>AI Pipeline</option></select></label><label>TARGET TIMELINE<select name="timeline" required><option value="" disabled selected>Select a window</option><option>Under 1 month</option><option>1–3 months</option><option>3–6 months</option><option>Exploring</option></select></label></div><label>BRIEF<textarea name="brief" rows="4" placeholder="What needs to work better?" required></textarea></label><button class="button button-dark submit-button" type="submit">Send project brief <span>↗</span></button><p class="form-note mono">OPENS A PRE-FILLED EMAIL IN YOUR MAIL APP.</p></form>
     </section>
+  <section class="rating-dock" id="rate-ui" aria-labelledby="rating-title">
+    <div class="rating-heading"><p class="eyebrow mono">05 / INTERFACE CHECK</p><h2 id="rating-title">Rate this UI</h2><p class="rating-summary mono" id="rating-summary" aria-live="polite">No ratings yet</p></div>
+    <form class="rating-form" id="rating-form">
+      <fieldset class="rating-scale"><legend class="mono">YOUR SCORE</legend><div class="rating-options">
+        <button type="button" class="rating-choice" data-rating="1" aria-pressed="false"><b>1</b><span>Confusing</span></button>
+        <button type="button" class="rating-choice" data-rating="2" aria-pressed="false"><b>2</b><span>Rough</span></button>
+        <button type="button" class="rating-choice" data-rating="3" aria-pressed="false"><b>3</b><span>Okay</span></button>
+        <button type="button" class="rating-choice" data-rating="4" aria-pressed="false"><b>4</b><span>Sharp</span></button>
+        <button type="button" class="rating-choice" data-rating="5" aria-pressed="false"><b>5</b><span>Dialed</span></button>
+      </div></fieldset>
+      <fieldset class="rating-tags"><legend class="mono">OPTIONAL / WHAT STOOD OUT</legend><div class="tag-options"><button type="button" data-tag="Text size" aria-pressed="false">Text size</button><button type="button" data-tag="Buttons" aria-pressed="false">Buttons</button><button type="button" data-tag="Layout" aria-pressed="false">Layout</button><button type="button" data-tag="Motion" aria-pressed="false">Motion</button></div></fieldset>
+      <label class="rating-comment mono" for="rating-comment">ONE-LINE NOTE<input id="rating-comment" name="comment" type="text" maxlength="240" placeholder="What would you adjust?"></label>
+      <button class="button button-dark rating-submit" type="submit">Save rating <span aria-hidden="true">↗</span></button>
+      <p class="rating-feedback mono" id="rating-feedback" role="status" aria-live="polite"></p>
+    </form>
+  </section>
   </main>
   <footer><a class="footer-brand" href="#top">ROBOSTUDIO<span> / AI SYSTEMS & WEB ENGINEERING</span></a><span class="mono">INDEPENDENT STUDIO · EST. 2020</span><a class="mono" href="#top">BACK TO TOP ↑</a></footer>
 </body>
